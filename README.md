@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://rv2hex.github.io/RV2designs/">
-    <img src="./pf.svg" alt="RV2 Designs — Web design, SEO & AEO in Mumbai" width="100%">
+    <img src="./web-seo-banner.svg" alt="RV2 Designs — Web design, SEO & AEO in Mumbai" width="100%">
   </a>
 </div>
 
