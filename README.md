@@ -1,17 +1,48 @@
 <div align="center">
-  <img src="./pf.svg" alt="Matrix Header" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./matrix-profile.svg" alt="rv2hex Matrix Cyber Profile" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://rv2hex.github.io/matrix-shooter/">
-    <img src="https://img.shields.io/badge/🎮_LAUNCH_MATRIX_DEFENDER-PLAY_GAME-00ff66?style=for-the-badge&labelColor=000000" alt="Play Matrix Shooter" />
+  <a href="https://rv2hex.github.io/RV2designs/">
+    <img src="./pf.svg" alt="RV2 Designs — Web design, SEO & AEO in Mumbai" width="100%">
   </a>
 </div>
+
+<h1 align="center">RV2 Designs</h1>
+
+<p align="center"><strong>Web design, SEO &amp; AEO</strong> · Mumbai, India</p>
+
+I design and build custom-coded websites with search foundations built in: fast, accessible, and structured for Google and answer engines.
+
+**Portfolio:** [rv2hex.github.io/RV2designs](https://rv2hex.github.io/RV2designs/)  
+**Website Health Check:** [six-question scorecard](https://rv2hex.github.io/RV2designs/website-audit/)
+
+<div align="center">
+  <a href="https://rv2hex.github.io/RV2designs/">
+    <img src="./web-seo-profile.svg" alt="Selected work: P.S. Kadka Interior, THRYD., Hotel Pinewake and Slow Beam Coffee" width="100%">
+  </a>
+</div>
+
+## What I do
+
+- **Web design and build** — custom-coded websites, no templates or page builders.
+- **Technical SEO** — crawlable markup, canonical URLs, structured data, sitemaps and search-friendly architecture.
+- **AEO** — clear answers, consistent entity details and content structured for AI search and answer engines.
+- **Performance and accessibility** — Core Web Vitals, WCAG 2.1 AA checks, reduced motion and keyboard-friendly interaction.
+- **Local search basics** — clear Mumbai location details and consistent business information.
+
+## Selected work
+
+| Build | What it is | Link |
+| --- | --- | --- |
+| **P.S. Kadka Interior** | Live client build, still under construction | [P.S. Kadka Interior live site](https://rv2hex.github.io/PK_kadka_interiors/) |
+| **THRYD.** | Live client storefront, still under construction | [THRYD. storefront](https://rv2hex.github.io/THRYD/) |
+| **THRYD. case study** | Build notes, measured results and next pass | [THRYD. case study — measured results](https://rv2hex.github.io/RV2designs/case-study/thryd/) |
+| **Hotel Pinewake** | Fictional hotel concept, no live bookings | [Hotel Pinewake concept](https://rv2hex.github.io/RV2designs/work/hotel-pinewake/) |
+| **Slow Beam Coffee** | Fictional coffee concept, demo checkout only | [Slow Beam Coffee concept](https://rv2hex.github.io/RV2designs/work/slow-beam-coffee/) |
+
+## About
+
+**RV2 Designs** is Rishi Vijay Vishwakarma (design, build and search) and Rinu Vishwakarma (senior developer), based in Mumbai. The studio builds for small businesses that want a site to be found, understood and chosen.
+
+Measured client snapshots (mobile Lighthouse, December 2026): P.S. Kadka Interior **99 / 100 / 100 / 100**; THRYD. **67 / 96 / 100 / 100** for performance / accessibility / best practices / SEO. These are dated snapshots, not guarantees; the THRYD. case study states the next pass.
+
+## Elsewhere
+
+[Portfolio](https://rv2hex.github.io/RV2designs/) · [Website Health Check](https://rv2hex.github.io/RV2designs/website-audit/) · [THRYD. case study](https://rv2hex.github.io/RV2designs/case-study/thryd/) · [Email](mailto:rv2xx699@gmail.com) · [GitHub](https://github.com/rv2hex)

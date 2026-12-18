@@ -1,157 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="100%" height="100%" style="background-color: #020004;">
-  <defs>
-    <!-- Red Neon Glow Filter -->
-    <filter id="neon-red-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="blur1" />
-      <feGaussianBlur stdDeviation="6" result="blur2" />
-      <feGaussianBlur stdDeviation="12" result="blur3" />
-      <feMerge>
-        <feMergeNode in="blur3" />
-        <feMergeNode in="blur2" />
-        <feMergeNode in="blur1" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">RV2 Designs — Web design, SEO &amp; AEO, Mumbai</title>
+  <desc id="bannerDesc">Editorial banner for RV2 Designs: web design, SEO and answer engine optimisation for businesses in Mumbai, India.</desc>
 
-    <!-- Center Badge Glass Glow -->
-    <filter id="badge-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="8" result="blur" />
-      <feComponentTransfer in="blur" result="brightBlur">
-        <feFuncA type="linear" slope="0.6"/>
-      </feComponentTransfer>
-      <feMerge>
-        <feMergeNode in="brightBlur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+  <rect width="1500" height="500" fill="#e6e8de"/>
 
-    <!-- Radial Background Gradient -->
-    <radialGradient id="matrix-bg-gradient" cx="50%" cy="50%" r="75%">
-      <stop offset="0%" stop-color="#3d000b" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#120004" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#020004" stop-opacity="1"/>
-    </radialGradient>
-
-    <!-- Scanline Overlay -->
-    <pattern id="scanlines" width="100" height="3" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="100" y2="0" stroke="#000000" stroke-width="1" opacity="0.4"/>
-    </pattern>
-
-    <style>
-      /* Fall Animations for Rain Layers */
-      @keyframes fall-layer-bg {
-        0% { transform: translateY(-350px); }
-        100% { transform: translateY(650px); }
-      }
-
-      @keyframes fall-layer-mid {
-        0% { transform: translateY(-420px); }
-        100% { transform: translateY(720px); }
-      }
-
-      /* Center Badge Pulse */
-      @keyframes badge-pulse {
-        0%, 100% { stroke-opacity: 0.6; }
-        50% { stroke-opacity: 1; }
-      }
-
-      /* Base Font Settings */
-      .matrix-text {
-        font-family: 'Courier New', 'Consolas', 'Hiragino Kaku Gothic Pro', 'Yu Gothic', 'Meiryo', monospace;
-        text-anchor: middle;
-      }
-
-      .bg-rain { animation: fall-layer-bg linear infinite; }
-      .mid-rain { animation: fall-layer-mid linear infinite; }
-
-      .badge-border { animation: badge-pulse 3s ease-in-out infinite; }
-    </style>
-  </defs>
-
-  <!-- Base Background Canvas -->
-  <rect width="100%" height="100%" fill="#020004" />
-  <rect width="100%" height="100%" fill="url(#matrix-bg-gradient)" />
-
-  <g class="matrix-text" font-size="12" fill="#7a0018" opacity="0.55">
-    <g class="bg-rain" style="animation-duration: 7.4s; animation-delay: -4.2s;"><text x="40" y="0"><tspan x="40" dy="0">層</tspan><tspan x="40" dy="14">未</tspan><tspan x="40" dy="14">部</tspan><tspan x="40" dy="14">電</tspan><tspan x="40" dy="14">世</tspan><tspan x="40" dy="14">時</tspan><tspan x="40" dy="14">知</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.8s; animation-delay: -0.9s;"><text x="150" y="0"><tspan x="150" dy="0">空</tspan><tspan x="150" dy="14">暗</tspan><tspan x="150" dy="14">制</tspan><tspan x="150" dy="14">終</tspan><tspan x="150" dy="14">空</tspan><tspan x="150" dy="14">空</tspan><tspan x="150" dy="14">世</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.5s; animation-delay: -4.5s;"><text x="260" y="0"><tspan x="260" dy="0">神</tspan><tspan x="260" dy="14">構</tspan><tspan x="260" dy="14">層</tspan><tspan x="260" dy="14">漆</tspan><tspan x="260" dy="14">神</tspan><tspan x="260" dy="14">速</tspan><tspan x="260" dy="14">工</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.1s; animation-delay: -0.5s;"><text x="370" y="0"><tspan x="370" dy="0">意</tspan><tspan x="370" dy="14">空</tspan><tspan x="370" dy="14">工</tspan><tspan x="370" dy="14">工</tspan><tspan x="370" dy="14">考</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 6.4s; animation-delay: -4.8s;"><text x="480" y="0"><tspan x="480" dy="0">漆</tspan><tspan x="480" dy="14">脳</tspan><tspan x="480" dy="14">未</tspan><tspan x="480" dy="14">実</tspan><tspan x="480" dy="14">界</tspan><tspan x="480" dy="14">由</tspan><tspan x="480" dy="14">世</tspan><tspan x="480" dy="14">能</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.3s; animation-delay: -3.9s;"><text x="1030" y="0"><tspan x="1030" dy="0">越</tspan><tspan x="1030" dy="14">習</tspan><tspan x="1030" dy="14">意</tspan><tspan x="1030" dy="14">限</tspan><tspan x="1030" dy="14">神</tspan><tspan x="1030" dy="14">間</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.9s; animation-delay: -4.3s;"><text x="1140" y="0"><tspan x="1140" dy="0">焉</tspan><tspan x="1140" dy="14">神</tspan><tspan x="1140" dy="14">速</tspan><tspan x="1140" dy="14">暗</tspan><tspan x="1140" dy="14">量</tspan><tspan x="1140" dy="14">志</tspan><tspan x="1140" dy="14">層</tspan><tspan x="1140" dy="14">漆</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 8.0s; animation-delay: -3.5s;"><text x="1250" y="0"><tspan x="1250" dy="0">赤</tspan><tspan x="1250" dy="14">神</tspan><tspan x="1250" dy="14">意</tspan><tspan x="1250" dy="14">算</tspan><tspan x="1250" dy="14">真</tspan><tspan x="1250" dy="14">終</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 7.3s; animation-delay: -3.1s;"><text x="1360" y="0"><tspan x="1360" dy="0">算</tspan><tspan x="1360" dy="14">志</tspan><tspan x="1360" dy="14">気</tspan><tspan x="1360" dy="14">終</tspan><tspan x="1360" dy="14">内</tspan></text></g>
-    <g class="bg-rain" style="animation-duration: 5.7s; animation-delay: -3.7s;"><text x="1470" y="0"><tspan x="1470" dy="0">速</tspan><tspan x="1470" dy="14">能</tspan><tspan x="1470" dy="14">人</tspan><tspan x="1470" dy="14">子</tspan><tspan x="1470" dy="14">来</tspan><tspan x="1470" dy="14">時</tspan><tspan x="1470" dy="14">真</tspan></text></g>
+  <g fill="none" stroke="#c8d0c2" stroke-width="1">
+    <path d="M72 48V452M960 48V452M1428 48V452"/>
+    <path d="M72 48H1428M72 452H1428"/>
+    <path d="M1030 200H1428M1030 300H1428M1030 400H1428"/>
   </g>
 
-  <g class="matrix-text" font-size="16" fill="#ff1a40">
-    <g class="mid-rain" style="animation-duration: 5.1s; animation-delay: -1.1s;"><text x="120" y="0"><tspan x="120" dy="0">未</tspan><tspan x="120" dy="14">時</tspan><tspan x="120" dy="14">人</tspan><tspan x="120" dy="14">速</tspan></text></g>
-    <g class="mid-rain" style="animation-duration: 5.9s; animation-delay: -2.8s;"><text x="320" y="0"><tspan x="320" dy="0">子</tspan><tspan x="320" dy="14">路</tspan><tspan x="320" dy="14">由</tspan><tspan x="320" dy="14">👾</tspan><tspan x="320" dy="14">👾</tspan><tspan x="320" dy="14">思</tspan></text></g>
-    <g class="mid-rain" style="animation-duration: 5.2s; animation-delay: -2.3s;"><text x="520" y="0"><tspan x="520" dy="0">赤</tspan><tspan x="520" dy="14">漆</tspan><tspan x="520" dy="14">空</tspan><tspan x="520" dy="14">焉</tspan><tspan x="520" dy="14">限</tspan><tspan x="520" dy="14">世</tspan></text></g>
-    <g class="mid-rain" style="animation-duration: 5.8s; animation-delay: -2.2s;"><text x="980" y="0"><tspan x="980" dy="0">路</tspan><tspan x="980" dy="14">志</tspan><tspan x="980" dy="14">👾</tspan><tspan x="980" dy="14">回</tspan><tspan x="980" dy="14">1</tspan><tspan x="980" dy="14">間</tspan></text></g>
-    <g class="mid-rain" style="animation-duration: 5.5s; animation-delay: -2.1s;"><text x="1180" y="0"><tspan x="1180" dy="0">系</tspan><tspan x="1180" dy="14">神</tspan><tspan x="1180" dy="14">電</tspan><tspan x="1180" dy="14">知</tspan></text></g>
-    <g class="mid-rain" style="animation-duration: 4.2s; animation-delay: -2.1s;"><text x="1380" y="0"><tspan x="1380" dy="0">1</tspan><tspan x="1380" dy="14">回</tspan><tspan x="1380" dy="14">志</tspan><tspan x="1380" dy="14">👾</tspan><tspan x="1380" dy="14">👾</tspan></text></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="78" cy="79" r="5" fill="#e4002b"/>
+    <text x="96" y="85" fill="#2f5d4e" font-size="15" font-weight="700" letter-spacing="2.6">RV2 DESIGNS / MUMBAI</text>
+    <text x="1010" y="85" fill="#4c594f" font-size="13" font-weight="700" letter-spacing="2.2">WHAT I DO</text>
+    <text x="72" y="371" fill="#3d4a3f" font-size="25">Custom-coded websites with search built in.</text>
+    <text x="72" y="432" fill="#2f5d4e" font-size="14" font-weight="700" letter-spacing="1.6">RV2HEX.GITHUB.IO/RV2DESIGNS</text>
+    <text x="1428" y="432" fill="#4c594f" font-size="13" font-weight="700" letter-spacing="1.6" text-anchor="end">MUMBAI, INDIA</text>
   </g>
 
-  <g class="mid-rain" style="animation-duration: 5.0s; animation-delay: -2.0s;"><text x="330" y="260" font-size="64" text-anchor="middle" fill="#ff4d6d" filter="url(#neon-red-glow)">👾</text></g>
-  <g class="mid-rain" style="animation-duration: 6.2s; animation-delay: -4.1s;"><text x="1170" y="260" font-size="64" text-anchor="middle" fill="#ff4d6d" filter="url(#neon-red-glow)">👾</text></g>
-
-  <!-- CENTER ELEMENT: CYBERPUNK HIGH-TECH BADGE for "rv2hex@github" -->
-  <g transform="translate(750, 250)">
-    <!-- Ambient Red Glow Behind Center Badge -->
-    <rect x="-310" y="-75" width="620" height="150" rx="16" fill="#ff003a" opacity="0.18" filter="url(#badge-glow)" />
-
-    <!-- Backdrop Dark Glassmorphism Container -->
-    <rect x="-300" y="-65" width="600" height="130" rx="12" fill="#040008" fill-opacity="0.88" stroke="#ff003d" stroke-width="2.5" class="badge-border"/>
-
-    <!-- Outer Decorative Cyber Corner Brackets -->
-    <!-- Top-Left Bracket -->
-    <path d="M -315 -50 L -315 -75 L -290 -75" fill="none" stroke="#ff1a47" stroke-width="3.5" stroke-linecap="round"/>
-    <!-- Top-Right Bracket -->
-    <path d="M 315 -50 L 315 -75 L 290 -75" fill="none" stroke="#ff1a47" stroke-width="3.5" stroke-linecap="round"/>
-    <!-- Bottom-Left Bracket -->
-    <path d="M -315 50 L -315 75 L -290 75" fill="none" stroke="#ff1a47" stroke-width="3.5" stroke-linecap="round"/>
-    <!-- Bottom-Right Bracket -->
-    <path d="M 315 50 L 315 75 L 290 75" fill="none" stroke="#ff1a47" stroke-width="3.5" stroke-linecap="round"/>
-
-    <!-- Inner Red Neon Frame Accent Lines -->
-    <line x1="-280" y1="-50" x2="280" y2="-50" stroke="#ff0033" stroke-width="1" stroke-dasharray="8 4" opacity="0.6"/>
-    <line x1="-280" y1="50" x2="280" y2="50" stroke="#ff0033" stroke-width="1" stroke-dasharray="8 4" opacity="0.6"/>
-
-    <!-- Top Subtitle / Cyber Tag -->
-    <text x="0" y="-32" font-family="'Courier New', Monaco, monospace" font-size="12" font-weight="bold" fill="#ff4d6d" letter-spacing="4" text-anchor="middle" opacity="0.95">
-      &lt; MATRIX CORE // IDENTITY AUTHORIZED &gt;
-    </text>
-
-    <!-- MAIN CENTER TEXT: rv2hex@github -->
-    <g filter="url(#head-lead-glow)">
-      <!-- Main Text Drop Shadow for Cyber Depth -->
-      <text x="2" y="16" font-family="'Consolas', 'Courier New', 'Ubuntu Mono', monospace" font-size="44" font-weight="900" fill="#3a000d" letter-spacing="2" text-anchor="middle">
-        rv2hex@github
-      </text>
-      <!-- Foreground Vivid White-Red Neon Text -->
-      <text x="0" y="14" font-family="'Consolas', 'Courier New', 'Ubuntu Mono', monospace" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="2" text-anchor="middle">
-        <tspan fill="#ff335b">rv2hex</tspan><tspan fill="#ffffff">@</tspan><tspan fill="#ff1a40">github</tspan>
-      </text>
-    </g>
-
-    <!-- Bottom Status Bar -->
-    <text x="0" y="38" font-family="'Courier New', Monaco, monospace" font-size="11" font-weight="bold" fill="#ff8093" letter-spacing="3" text-anchor="middle" opacity="0.85">
-      [ SYSTEM: ONLINE ] [ SECURE PROTOCOL v2.0 ]
-    </text>
-
-    <!-- Small Corner LED Indicators -->
-    <circle cx="-280" cy="-40" r="3" fill="#ff0033" />
-    <circle cx="-270" cy="-40" r="2" fill="#ff4d6d" opacity="0.7"/>
-    <circle cx="280" cy="-40" r="3" fill="#ff0033" />
-    <circle cx="270" cy="-40" r="2" fill="#ff4d6d" opacity="0.7"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="72" y="207" fill="#1e2a21" font-size="102">Web design,</text>
+    <text x="72" y="307" fill="#2f5d4e" font-size="102">SEO &amp; AEO.</text>
   </g>
 
-  <!-- CRT Monitor Scanlines Overlay Pattern -->
-  <rect width="100%" height="100%" fill="url(#scanlines)" pointer-events="none"/>
+  <rect x="72" y="334" width="64" height="3" fill="#e4002b"/>
 
-  <!-- Vignette Border (Cinematic Darkened Borders) -->
-  <rect width="100%" height="100%" fill="none" stroke="#020004" stroke-width="26" opacity="0.85"/>
-  <rect width="100%" height="100%" fill="none" stroke="#000000" stroke-width="48" opacity="0.45"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="1010" y="166" fill="#1e2a21" font-size="30">Web design</text>
+    <text x="1010" y="266" fill="#1e2a21" font-size="30">SEO</text>
+    <text x="1010" y="366" fill="#1e2a21" font-size="30">AEO</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="1010" y="194" fill="#4c594f" font-size="14">Custom-coded, no templates</text>
+    <text x="1010" y="294" fill="#4c594f" font-size="14">Technical foundations, local search</text>
+    <text x="1010" y="394" fill="#4c594f" font-size="14">Structured for answers, not just links</text>
+    <text x="1428" y="132" fill="#e4002b" font-size="12" font-weight="700" text-anchor="end">01</text>
+    <text x="1428" y="232" fill="#e4002b" font-size="12" font-weight="700" text-anchor="end">02</text>
+    <text x="1428" y="332" fill="#e4002b" font-size="12" font-weight="700" text-anchor="end">03</text>
+  </g>
 </svg>
