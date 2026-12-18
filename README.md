@@ -6,7 +6,7 @@
 
 <h1 align="center">RV2 Designs</h1>
 
-<p align="center"><strong>Web design, SEO &amp; AEO</strong> · Mumbai, India</p>
+<p align="center"><strong>Rishi Vijay Vishwakarma</strong> · Web design, SEO &amp; AEO · Mumbai, India</p>
 
 I design and build custom-coded websites with search foundations built in: fast, accessible, and structured for Google and answer engines.
 
