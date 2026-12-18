@@ -45,4 +45,4 @@ Measured client snapshots (mobile Lighthouse, December 2026): P.S. Kadka Interio
 
 ## Elsewhere
 
-[Portfolio](https://rv2hex.github.io/RV2designs/) · [Website Health Check](https://rv2hex.github.io/RV2designs/website-audit/) · [THRYD. case study](https://rv2hex.github.io/RV2designs/case-study/thryd/) · [Email](mailto:rv2xx699@gmail.com) · [GitHub](https://github.com/rv2hex)
+[Portfolio](https://rv2hex.github.io/RV2designs/) · [Portfolio source](https://github.com/rv2hex/RV2designs) · [Website Health Check](https://rv2hex.github.io/RV2designs/website-audit/) · [THRYD. case study](https://rv2hex.github.io/RV2designs/case-study/thryd/) · [Email](mailto:rv2xx699@gmail.com) · [GitHub](https://github.com/rv2hex)
