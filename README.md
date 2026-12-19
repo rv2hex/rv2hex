@@ -11,7 +11,8 @@
 I design and build custom-coded websites with search foundations built in: fast, accessible, and structured for Google and answer engines.
 
 **Portfolio:** [rv2hex.github.io/RV2designs](https://rv2hex.github.io/RV2designs/)  
-**Website Health Check:** [six-question scorecard](https://rv2hex.github.io/RV2designs/website-audit/)
+**Website Health Check:** [six-question scorecard](https://rv2hex.github.io/RV2designs/website-audit/)  
+**WhatsApp:** [+91 99872 79570](https://wa.me/919987279570) · **Email:** [rv2xx699@gmail.com](mailto:rv2xx699@gmail.com)
 
 <div align="center">
   <a href="https://rv2hex.github.io/RV2designs/">
@@ -26,6 +27,19 @@ I design and build custom-coded websites with search foundations built in: fast,
 - **AEO** — clear answers, consistent entity details and content structured for AI search and answer engines.
 - **Performance and accessibility** — Core Web Vitals, WCAG 2.1 AA checks, reduced motion and keyboard-friendly interaction.
 - **Local search basics** — clear Mumbai location details and consistent business information.
+
+## How I work
+
+1. **Brief** — one WhatsApp message about what the business sells and who buys it.
+2. **Direction** — scope, price and an honest opinion on whether a new site is the right move.
+3. **Build** — custom-coded and responsive, with SEO and AEO foundations in place.
+4. **Launch** — your domain, source files, and a 30-day baseline over agreed search questions.
+
+No rankings or AI placements are guaranteed. Every build ships with measured technical foundations.
+
+## Built with
+
+Hand-written HTML, CSS and vanilla JavaScript on static hosting — no framework, no page builder, no trackers.
 
 ## Selected work
 
@@ -45,4 +59,4 @@ Measured client snapshots (mobile Lighthouse, December 2026): P.S. Kadka Interio
 
 ## Elsewhere
 
-[Portfolio](https://rv2hex.github.io/RV2designs/) · [Portfolio source](https://github.com/rv2hex/RV2designs) · [Website Health Check](https://rv2hex.github.io/RV2designs/website-audit/) · [THRYD. case study](https://rv2hex.github.io/RV2designs/case-study/thryd/) · [Email](mailto:rv2xx699@gmail.com) · [GitHub](https://github.com/rv2hex)
+[Portfolio](https://rv2hex.github.io/RV2designs/) · [Portfolio source](https://github.com/rv2hex/RV2designs) · [Website Health Check](https://rv2hex.github.io/RV2designs/website-audit/) · [THRYD. case study](https://rv2hex.github.io/RV2designs/case-study/thryd/) · [Instagram](https://www.instagram.com/rv2designs/) · [WhatsApp](https://wa.me/919987279570) · [Email](mailto:rv2xx699@gmail.com) · [GitHub](https://github.com/rv2hex)
