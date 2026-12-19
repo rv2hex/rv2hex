@@ -55,7 +55,7 @@ Hand-written HTML, CSS and vanilla JavaScript on static hosting — no framework
 
 **RV2 Designs** is Rishi Vijay Vishwakarma (design, build and search) and Rinu Vishwakarma (senior developer), based in Mumbai. The studio builds for small businesses that want a site to be found, understood and chosen.
 
-Measured client snapshots (mobile Lighthouse, December 2026): P.S. Kadka Interior **99 / 100 / 100 / 100**; THRYD. **67 / 96 / 100 / 100** for performance / accessibility / best practices / SEO. These are dated snapshots, not guarantees; the THRYD. case study states the next pass.
+Measured client snapshots (mobile Lighthouse, December 2026): P.S. Kadka Interior **99 / 100 / 100 / 100**; THRYD. **91 / 100 / 100 / 100** for performance / accessibility / best practices / SEO (median of three live runs, 19 Dec 2026; up from 67 / 96 / 100 / 100). These are dated snapshots, not guarantees; the THRYD. case study states the remaining targets.
 
 ## Elsewhere
 
